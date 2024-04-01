@@ -3,3 +3,5 @@
 *.so
 __pycache__
 phylib_wrap.c
+.server.py.swp
+phylib.db
