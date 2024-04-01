@@ -1,0 +1,5 @@
+*.o
+*.svg
+*.so
+__pycache__
+phylib_wrap.c
